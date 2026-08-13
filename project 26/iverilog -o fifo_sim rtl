@@ -1,0 +1,31 @@
+vvp fifo_sim
+------------------------------------
+       FIFO TESTBENCH STARTED
+------------------------------------
+RESET TEST : PASS
+
+Writing data into FIFO...
+Time=... : WRITE Data = 10
+Time=... : WRITE Data = 20
+Time=... : WRITE Data = 30
+Time=... : WRITE Data = 40
+Time=... : WRITE Data = 50
+
+Reading data from FIFO...
+Time=... : READ Data = 10 : PASS
+Time=... : READ Data = 20 : PASS
+Time=... : READ Data = 30 : PASS
+Time=... : READ Data = 40 : PASS
+Time=... : READ Data = 50 : PASS
+
+EMPTY TEST : PASS
+
+Testing FIFO FULL condition...
+...
+FULL TEST : PASS
+
+FINAL EMPTY TEST : PASS
+
+------------------------------------
+       FIFO SIMULATION FINISHED
+------------------------------------
